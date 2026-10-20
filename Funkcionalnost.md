@@ -1,0 +1,1 @@
+Aplikacija omogoča: množenje, deljenje, seštevanje ter odštevanje
